@@ -1,0 +1,79 @@
+/* Configuración General */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Encabezado y Navegación */
+header {
+  background-color: #2e7d32;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+nav {
+  text-align: center;
+  padding: 10px;
+  background: #1b5e20;
+  position: sticky; /* Opcional: mantiene el menú visible al hacer scroll */
+  top: 0;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Contenedores */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+/* Galería */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 300px;
+  margin: 10px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+.caption {
+  font-size: 12px; 
+  color: #666;
+  text-align: center;
+}
+
+/* Pie de página */
+footer {
+  background: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+}
